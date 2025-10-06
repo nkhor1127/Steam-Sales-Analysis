@@ -7,13 +7,13 @@ The dataset is publicly available on Kaggle:
 **[Steam Sales Historical Dataset](https://www.kaggle.com/datasets/benjaminlundkvist/steam-sales-historical-dataset)** by Benjamin Lundkvist.  
 
 The workflow combines:
-- **SQL (PostgreSQL)** for cleaning & exploration  
+- **SQL (PostgreSQL)** for exploration & Excel for cleaning
 - **Power BI** for interactive dashboards and storytelling  
 
 ---
 
 ## Tools & Skills
-- **SQL (PostgreSQL):** Data cleaning, filtering, and analysis  
+- **SQL (PostgreSQL):** Data exploration, filtering, and analysis  
 - **Power BI:** Data modeling, KPI cards, interactive dashboards  
 - **GitHub:** Project documentation and version control  
 
